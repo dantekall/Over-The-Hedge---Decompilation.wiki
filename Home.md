@@ -1,1 +1,1 @@
-Welcome to the Over-The-Hedge Decompilation wiki!
+Welcome to the Over-The-Hedge Decompilation wiki! This wiki is meant to explain how to reverse engineer and decompile the PS2 version of Over The Hedge in a series of high-level and in-depth tutorials!
