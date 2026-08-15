@@ -15,6 +15,9 @@ Let's examine the raw decompiled functions provided from Ghidra to understand ho
 1. The Resource Loader
 
 
+
+
+
 void FUN_00268248(undefined8 param_1) {
   int *piVar1;
   undefined8 uVar2;
@@ -47,6 +50,11 @@ void FUN_00268248(undefined8 param_1) {
 ### 2. The Texture Loader (`FUN_002ce678`)
 
 
+
+
+
+
+
 undefined4 FUN_002ce678(undefined8 param_1) {
   undefined4 uVar1;
   long lVar2;
@@ -66,7 +74,6 @@ undefined4 FUN_002ce678(undefined8 param_1) {
   return uVar1;
 }
 
-```
 
 * **What it does:** It allocates memory specifically for handling textures, labels the context as `"Texture Loader"`, sets up a dedicated streaming buffer (`0x1000`), and returns a success status flag (`1` or `0`).
 
@@ -95,7 +102,7 @@ This hands-on walkthrough bridges static analysis with live emulation testing. F
 2. Navigate to the symbol tree and search for `FUN_00268248` (the Resource Loader function we analyzed above).
 3. Locate the string reference `"Resource Loader"` stored at offset `iVar3 + 0x18`.
 
-### Step 2: Make a Controlled Modification
+****### Step 2: Make a Controlled Modification
 
 1. Right-click the string pointer or data bytes, and select **Patch Instruction** and write nop.
 2. Export the modified ELF or patch your game image workspace.
