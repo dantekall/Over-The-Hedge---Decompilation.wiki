@@ -40,6 +40,11 @@ void FUN_00268248(undefined8 param_1) {
 
 * **What it does:** It registers itself with the descriptive string `"Resource Loader"`, sets up memory pools (`0x8000` block allocations via `FUN_0030b310`), and configures periodic system alarms (`SetAlarm`) whose tick rates adapt depending on whether the system is running NTSC (`0x80`) or PAL (`0x78`).
 
+
+
+
+
+
 ### 2. The Texture Loader (`FUN_002ce678`)
 
 ```c
