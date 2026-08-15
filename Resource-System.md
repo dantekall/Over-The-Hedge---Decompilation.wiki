@@ -12,7 +12,7 @@ Before diving into the tutorial, let's summarize our foundational knowledge of t
 
 Let's examine the raw decompiled functions provided from Ghidra to understand how the system wakes up and manages its tasks.
 
-### 1. The Resource Loader (`FUN_00268248`)
+1. The Resource Loader
 
 
 void FUN_00268248(undefined8 param_1) {
@@ -44,10 +44,9 @@ void FUN_00268248(undefined8 param_1) {
 
 
 
-
 ### 2. The Texture Loader (`FUN_002ce678`)
 
-```c
+
 undefined4 FUN_002ce678(undefined8 param_1) {
   undefined4 uVar1;
   long lVar2;
@@ -154,4 +153,3 @@ The asset system processes files through a tightly controlled, multi-stage runti
 | **3. Stream Buffer Allocation** | A block-aligned buffer is allocated in RAM (typically managed by low-level IOP file-stream helpers). | Data is read from the disc via DMA (Direct Memory Access). |
 | **4. Decompression & Parsing** | Raw binary blocks are parsed into engine-native structures (e.g., `ModelObject` hierarchies, texture headers). | CPU processes the chunks and builds run-time object instances. |
 | **5. Hardware Upload** | Textures are pushed to VRAM; geometry buffers are prepared for the Graphics Synthesizer. | `Graphics Synthesizer` (GS) renders the assets on screen. |
-
