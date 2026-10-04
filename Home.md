@@ -1,6 +1,6 @@
-Welcome to the Over The Hedge Decompilation Wiki! Above all else, this wiki explains how to reverse engineer the PS2 version of Over The Hedge in a series of high-level and in-depth tutorials.
+Welcome to the Over The Hedge Decompilation Wiki! Above all else, this wiki explains how Over The Hedge's architecture works.
 
-This wiki will teach you everything you need to know as you progress, with lots of examples along the way.
+This wiki will teach you everything you need to know about the game's architecture, with lots of examples along the way.
 
 Whether you’re interested in decompiling the game as a hobby or you wanna help out, you’re in the right place!
 
