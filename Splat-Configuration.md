@@ -1,4 +1,4 @@
-### 03_Splat_Configuration.md
+
 
 The `splat.yaml` file tells Splat how to interpret and split the target PlayStation 2 executable. It defines the input binary and describes the regions of the file that correspond to code and data. Splat uses this information to produce organized assembly and data files for the decompilation workflow. <citation src="1"></citation>
 
